@@ -1,0 +1,17 @@
+# 回测结果
+results/
+*.txt
+!README.md
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
